@@ -4,3 +4,5 @@ omegaconf
 sentencepiece
 soundfile
 onnx-asr[cpu,hub]
+pyannote-audio==4.0.0
+torchcodec==0.7.0
