@@ -1,0 +1,6 @@
+jiwer
+hydra-core
+omegaconf
+sentencepiece
+soundfile
+onnx-asr[cpu,hub]

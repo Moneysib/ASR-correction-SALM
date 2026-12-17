@@ -1,0 +1,16 @@
+transformers==4.57.1
+datasets
+soundfile
+jiwer
+hydra-core
+omegaconf
+sentencepiece
+huggingface_hub
+onnx-asr[cpu,hub]
+numpy
+pandas
+matplotlib
+tqdm
+pyyaml
+ipykernel
+nbstripout
